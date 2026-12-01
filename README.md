@@ -44,7 +44,21 @@ browsing experience.
 
 ## Project Screenshots
 
-Screenshots will be added here.
+### Homepage
+![Homepage](./homepage.png)
+
+### About Us
+![About Us](./about-us.png)
+
+### Product Categories
+![Categories](./categories.png)
+
+### Product Listing
+![Products](./products.png)
+
+### Product Details
+![Product Details](./product-details.png)
+
 
 ## Project Information
 
